@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\AdsBoardSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{15CAAA99-1512-45FF-A8E1-B077354337F2}|AdsBoard\\AdsBoard.csproj|c:\\users\\user\\source\\repos\\adsboardsolution\\adsboard\\models\\listing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15CAAA99-1512-45FF-A8E1-B077354337F2}|AdsBoard\\AdsBoard.csproj|solutionrelative:adsboard\\models\\listing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15CAAA99-1512-45FF-A8E1-B077354337F2}|AdsBoard\\AdsBoard.csproj|c:\\users\\user\\source\\repos\\adsboardsolution\\adsboard\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15CAAA99-1512-45FF-A8E1-B077354337F2}|AdsBoard\\AdsBoard.csproj|solutionrelative:adsboard\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15CAAA99-1512-45FF-A8E1-B077354337F2}|AdsBoard\\AdsBoard.csproj|c:\\users\\user\\source\\repos\\adsboardsolution\\adsboard\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15CAAA99-1512-45FF-A8E1-B077354337F2}|AdsBoard\\AdsBoard.csproj|solutionrelative:adsboard\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15CAAA99-1512-45FF-A8E1-B077354337F2}|AdsBoard\\AdsBoard.csproj|c:\\users\\user\\source\\repos\\adsboardsolution\\adsboard\\adsboard.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{15CAAA99-1512-45FF-A8E1-B077354337F2}|AdsBoard\\AdsBoard.csproj|solutionrelative:adsboard\\adsboard.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15CAAA99-1512-45FF-A8E1-B077354337F2}|AdsBoard\\AdsBoard.csproj|c:\\users\\user\\source\\repos\\adsboardsolution\\adsboard\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15CAAA99-1512-45FF-A8E1-B077354337F2}|AdsBoard\\AdsBoard.csproj|solutionrelative:adsboard\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15CAAA99-1512-45FF-A8E1-B077354337F2}|AdsBoard\\AdsBoard.csproj|c:\\users\\user\\source\\repos\\adsboardsolution\\adsboard\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15CAAA99-1512-45FF-A8E1-B077354337F2}|AdsBoard\\AdsBoard.csproj|solutionrelative:adsboard\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15CAAA99-1512-45FF-A8E1-B077354337F2}|AdsBoard\\AdsBoard.csproj|c:\\users\\user\\source\\repos\\adsboardsolution\\adsboard\\addlistingwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15CAAA99-1512-45FF-A8E1-B077354337F2}|AdsBoard\\AdsBoard.csproj|solutionrelative:adsboard\\addlistingwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{73068c07-fba1-453f-99ae-6edf972119b2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddListingWindow.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\AdsBoardSolution\\AdsBoard\\AddListingWindow.cs",
+              "RelativeDocumentMoniker": "AdsBoard\\AddListingWindow.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\AdsBoardSolution\\AdsBoard\\AddListingWindow.cs",
+              "RelativeToolTip": "AdsBoard\\AddListingWindow.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAkwH0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:30:22.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\AdsBoardSolution\\AdsBoard\\Program.cs",
+              "RelativeDocumentMoniker": "AdsBoard\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\AdsBoardSolution\\AdsBoard\\Program.cs",
+              "RelativeToolTip": "AdsBoard\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAewBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T13:05:57.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\AdsBoardSolution\\AdsBoard\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "AdsBoard\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\AdsBoardSolution\\AdsBoard\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "AdsBoard\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T13:03:32.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\AdsBoardSolution\\AdsBoard\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "AdsBoard\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\AdsBoardSolution\\AdsBoard\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "AdsBoard\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAjwEoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T12:57:20.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdsBoard.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\AdsBoardSolution\\AdsBoard\\AdsBoard.csproj",
+              "RelativeDocumentMoniker": "AdsBoard\\AdsBoard.csproj",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\AdsBoardSolution\\AdsBoard\\AdsBoard.csproj",
+              "RelativeToolTip": "AdsBoard\\AdsBoard.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-01T13:47:19.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Listing.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\AdsBoardSolution\\AdsBoard\\Models\\Listing.cs",
+              "RelativeDocumentMoniker": "AdsBoard\\Models\\Listing.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\AdsBoardSolution\\AdsBoard\\Models\\Listing.cs",
+              "RelativeToolTip": "AdsBoard\\Models\\Listing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T13:00:54.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\AdsBoardSolution\\AdsBoard\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "AdsBoard\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\AdsBoardSolution\\AdsBoard\\Models\\Category.cs",
+              "RelativeToolTip": "AdsBoard\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T13:00:14.815Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
